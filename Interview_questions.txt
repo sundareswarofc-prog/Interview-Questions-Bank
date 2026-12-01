@@ -1,0 +1,32 @@
+Rate yourself in your stack
+Do you know about our company(benchmark)?
+Explain about your role in your last project and how you lead a team?
+Over all the projects you have worked which project which you enjoyed to build.
+What are microservices?
+What is websocket?
+What server you used to build websocket?
+How many active connection can a websocket establish.
+Explain OOPs and its four pillars.
+What are access modifiers?
+How to build an application integrated with google maps.
+How will rate yourself in SQL.
+Difference between MySQL and PostgresSQL?
+How will you structurize the XML data?
+What are the limitations of react?
+What are the technologies you use to build an full stack application?
+What are the advantages of Relational database?
+What is ORM?
+What are the types of joins?
+What is normalization?
+What is indexing in SQL?
+Explain MVC.
+Difference between function and class component in react.
+Is Node js is single threaded or multi threaded?
+What is your knowledge and experience in error handling?
+What is lambda service?
+Have you ever created a procedure in SQL?
+What is the average response time of your application you have worked?
+What types of API authentication you have worked with?
+What are closures in javascript?
+How to create a global variable in js?
+Difference between let and const?

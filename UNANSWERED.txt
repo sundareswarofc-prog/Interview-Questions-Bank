@@ -1,0 +1,66 @@
+- what is react fibre?
+- What is never, unknown and any in Typescript?
+- Explain about recoincilation process and diffin algorithm, snapshot;
+- what is peer dependencies?
+- Need to know what router packages what are the different routers? what are the packages need to install for routing?
+- need to understand the redux and useContext (work flow and syntax)
+- the setState function does not immediately change the state variable in the current render. React schedules the update and then renders the component with the new state.
+- What is meta tag in html?
+- what is diffrence between major minor and patch version?
+- what is weak map and set?
+- what is hydration in react?
+- NPM commands(NPM cli)
+- react portal
+- change any website content without touching the elements tab do it in console.
+- basically we are using JWT for authentication what are the other common methods to authenticate
+- How to architect a big project that was given to you from the scratch.
+- what is blocking and non-blocking in js?
+- what are used for sending web or mobile notification to the users?
+- what is interface and type in TS?
+- need to know about some debugging methods (lighthouse,performance)
+- array find, some, every
+- difference between typescript and js
+- What is short hand property?
+
+
+const obj1 = {};
+const obj2 = { key: 'b' };
+const obj3 = { key: 'c' };
+obj1[obj2] = 123;
+obj1[obj3] = 234;
+console.log(obj1[obj2]);
+
+
++true;
+
+!'Lydia';
+
+let a = 3;
+
+let b = new Number(3);
+
+let c = 3;
+
+console.log(a == b);
+
+console.log(a === b);
+
+console.log(b === c);
+
+let number = 0;
+
+console.log(number++);
+
+console.log(++number);
+
+console.log(number);
+
+"sundarii"
+
+Please make first letter of the above string in an uppercase
+
+// Input: { 'user_name': 'A', 'user_age': 25, 'job_title': 'Dev', 'job_salary': 1000 }
+
+
+// Output: { user: { name: 'A', age: 25 }, job: { title: 'Dev', salary: 1000 } }
+ 
