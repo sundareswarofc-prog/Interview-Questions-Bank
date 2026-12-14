@@ -1,10 +1,4 @@
-# Self Intro
 
- Hi, I'm Muthukumar. I've around one plus years of experience in software development.
-Basically, I'm react native developer. I've worked on two different projects in react-native.
-apart from the react native I've familiar in react, node js with mongo as well as postrgres db.
-In my free time I learn some new things or unaware concepts about react, react-native and nodejs.
-In holidays and leave days my hobbies are playing cricket and watching movies.
 
 # JavaScript Interview Questions:
 --------------------------------
