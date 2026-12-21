@@ -30,4 +30,22 @@ Please make first letter of the above string in an uppercase
 
 
 // Output: { user: { name: 'A', age: 25 }, job: { title: 'Dev', salary: 1000 } }
+
+console.log("Start");
+setTimeout(() => {
+ console.log("Timeout");
+}, 0);
+Promise.resolve().then(() => {
+ console.log("Promise 1");
+ process.nextTick(() => {
+   console.log("NextTick");
+ });
+});
+Promise.resolve().then(() => {
+ console.log("Promise 2");
+});
+process.nextTick(() => {
+ console.log("NextTick 2");
+});
+console.log("End");
  
