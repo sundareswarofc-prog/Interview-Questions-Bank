@@ -38,5 +38,5 @@
 
 
 
-// Output: { user: { name: 'A', age: 25 }, job: { title: 'Dev', salary: 1000 } }
+
  
