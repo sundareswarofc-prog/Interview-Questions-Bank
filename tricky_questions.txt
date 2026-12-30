@@ -1,3 +1,10 @@
+const obj1 = {};
+const obj2 = { key: 'b' };
+const obj3 = { key: 'c' };
+obj1[obj2] = 123;
+obj1[obj3] = 234;
+console.log(obj1[obj2]);
+
 +true;
 
 !'Lydia';
