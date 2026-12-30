@@ -21,6 +21,24 @@
 - array find, some, every
 - difference between typescript and js
 - What is short hand property?
+- How do you ensure the security with the AI tools you used in your project? (like env files)
+    If the interviewer asks how you protect secrets while using AI tools inside an IDE, you can say:
+
+    "I never hardcode API keys or sensitive credentials in my source code. For local development, I use environment variables and exclude .env files from Git.
+
+    When using AI coding assistants inside an IDE, I also configure the tool to exclude sensitive files from its context so that credentials are not accidentally shared with external AI services.
+
+    For production environments, I prefer using secret management services such as AWS Secrets Manager or HashiCorp Vault to securely retrieve credentials at runtime. I also follow the principle of least privilege by             restricting access to sensitive information."
+- API status code
+- what are the payloads you give to create a JWT token
+- any hasing password package
+- what is lifiting state up
+- what is component composition?(create smaller reusable component)
+- what is diff between useEffect and uselayoutEffect?
+
+
+
+
 
 
 const obj1 = {};
